@@ -1,0 +1,22 @@
+Flask>=2.0
+Flask-SQLAlchemy>=2.5
+Flask-Migrate>=3.1
+Flask-Cors>=3.0.10
+PyMySQL>=1.0
+opencv-python-headless>=4.5
+numpy>=1.21
+torch>=1.12
+ultralytics>=8.0
+flasgger==0.9.7.1
+tqdm>=4.65.0
+flask-restx>=1.2.0
+transformers>=4.30.0
+pdfplumber>=0.9.0
+pillow>=9.0.0
+pymupdf>=1.22.5
+pdf2image>=1.16.0
+pytesseract>=0.3.10
+huggingface-hub>=0.16.0
+# EasyOCR removed
+paddleocr>=2.7.0.3
+

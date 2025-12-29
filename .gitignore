@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Model files (large files)
+*.pdparams
+*.pdopt
+*.pyd
+*.dll
+*.pt
+assets/OCR/
+assets/extraction/
+assets/planonet/
+assets/vehicle/
+
+# Media files
+*.mp4
+*.avi
+*.mov
+video_bucket/
+branding_bucket/
+extraction_bucket/
+ocr_bucket/
+planonet_bucket/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
